@@ -1,0 +1,3 @@
+httpx>=0.28
+tqdm>=4.67
+ffmpeg-python>=0.2
